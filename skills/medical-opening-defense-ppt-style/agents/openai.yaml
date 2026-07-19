@@ -1,0 +1,4 @@
+interface:
+  display_name: "医学开题答辩PPT风格"
+  short_description: "复刻医学专硕开题答辩PPT视觉规范"
+  default_prompt: "Use $medical-opening-defense-ppt-style to create or revise a medical opening-defense slide deck in the learned style."
