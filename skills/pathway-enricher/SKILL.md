@@ -1,6 +1,28 @@
 ---
 name: pathway-enricher
-description: "Gene-set pathway enrichment analysis using Enrichr — queries KEGG, GO (BP/MF/CC), Reactome, WikiPathways, MSigDB, and Disease Ontology. Produces ranked pathway tables, interactive bubble charts, and a reproducible Markdown report."
+description: Gene-set pathway enrichment analysis using Enrichr — queries KEGG, GO (BP/MF/CC), Reactome, WikiPathways, MSigDB, and Disease Ontology. Produces ranked pathway tables, interactive bubble charts, and a reproducible Markdown report.
+license: MIT
+metadata:
+  version: 0.1.0
+  openclaw:
+    requires:
+      bins:
+      - python3
+    always: false
+    emoji: 🔬
+    homepage: https://github.com/ClawBio/ClawBio
+    os:
+    - darwin
+    - linux
+    install:
+    - kind: pip
+      package: requests
+    - kind: pip
+      package: matplotlib
+    - kind: pip
+      package: numpy
+    - kind: pip
+      package: pandas
 ---
 
 # 🔬 Pathway Enricher

@@ -1,6 +1,7 @@
 ---
 name: manuscript-writing
-description: "Structure academic research papers using IMRaD format. Use when writing research manuscripts, organizing paper sections, drafting abstracts, or constructing titles. Works well with human-writing and scientific-style skills."
+description: Structure academic research papers using IMRaD format. Use when writing research manuscripts, organizing paper sections, drafting abstracts, or constructing titles. Works well with human-writing and scientific-style skills.
+argument-hint: [paper topic or section to write]
 ---
 
 # Manuscript Writing Guide

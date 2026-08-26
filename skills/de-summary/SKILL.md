@@ -1,6 +1,55 @@
 ---
 name: de-summary
-description: "Summarise pre-computed differential expression results with ranked gene lists, biological themes, and publication-ready interpretation."
+description: Summarise pre-computed differential expression results with ranked gene lists, biological themes, and publication-ready
+  interpretation.
+license: MIT
+metadata:
+  version: 0.1.0
+  author: Manuel Corpas
+  tags:
+  - transcriptomics
+  - differential-expression
+  - summary
+  - interpretation
+  - bulk-rna-seq
+  inputs:
+  - name: de_results
+    type: file
+    format:
+    - csv
+    - tsv
+    required: true
+    description: "DESeq2, edgeR, or limma output table with columns: gene_id or gene_name, log2FoldChange, pvalue, padj (adjusted p-value). Optional columns: baseMean, lfcSE, stat."
+  outputs:
+  - name: report
+    type: file
+    format: md
+    description: Structured summary with top DE genes, biological themes, and key observations
+  - name: result
+    type: file
+    format: json
+    description: Machine-readable ranked gene list, themes, and summary statistics
+  - name: reproducibility
+    type: directory
+    description: commands.sh, environment.yml, checksums.sha256
+  openclaw:
+    requires:
+      bins:
+      - python3
+    always: false
+    emoji: 📊
+    homepage: https://github.com/ClawBio/ClawBio
+    os:
+    - darwin
+    - linux
+    trigger_keywords:
+    - DE summary
+    - differential expression summary
+    - top DE genes
+    - summarise DE results
+    - interpret DE
+    - volcano summary
+    - gene expression summary
 ---
 
 # Differential Expression Summary Reporter

@@ -1,6 +1,16 @@
 ---
 name: academic-paper
 description: "12-agent academic paper writing pipeline. 11 modes (full/plan/outline/revision/revision-coach/abstract/lit-review/format-convert/citation-check/disclosure/rebuttal-audit). 6 paper types, 5 citation formats, bilingual abstracts, LaTeX/DOCX-via-Pandoc/PDF output. Style Calibration + Writing Quality Check + Anti-Patterns with IRON RULE markers. Triggers: write paper, academic paper, guide my paper, parse reviews, audit my rebuttal, check my response draft, AI disclosure, 寫論文, 學術論文, 引導我寫論文, 審查意見, 評估回覆."
+metadata:
+  version: "3.2.0"
+  last_updated: "2026-06-01"
+  status: active
+  data_access_level: redacted
+  task_type: open-ended
+  related_skills:
+    - deep-research
+    - academic-paper-reviewer
+    - academic-pipeline
 ---
 
 # Academic Paper — Academic Paper Writing Agent Team

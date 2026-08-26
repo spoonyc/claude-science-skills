@@ -1,6 +1,10 @@
 ---
 name: ai-check
-description: "Use when someone asks \"does this sound AI?\", \"check if this is AI-written\", \"what gives this away as AI\", \"run ai-check on this\", or \"score this text\". Also use when reviewing a draft for AI tells before publishing, or when a piece of text reads as suspiciously polished, generic, or pattern-y and the user wants a forensic breakdown of why."
+description: >
+  Use when someone asks "does this sound AI?", "check if this is AI-written", "what gives
+  this away as AI", "run ai-check on this", or "score this text". Also use when reviewing
+  a draft for AI tells before publishing, or when a piece of text reads as suspiciously
+  polished, generic, or pattern-y and the user wants a forensic breakdown of why.
 ---
 
 # AI-Check Skill

@@ -1,6 +1,58 @@
 ---
 name: vcf-annotator
 description: "Annotate VCF variants with Ensembl VEP, ClinVar, and gnomAD. Ranks variants by impact (HIGH/MODERATE/LOW/MODIFIER) and generates a reproducible report."
+version: 0.1.0
+author: Sooraj (github.com/sooraj-codes)
+domain: genomics
+license: MIT
+emoji: "🧬"
+os: [darwin, linux]
+inputs:
+  - name: input
+    type: file
+    format: vcf
+    description: "VCF file (VCFv4.x, GRCh38)"
+    required: true
+outputs:
+  - name: report
+    type: file
+    format: md
+    description: Annotated variant report with ClinVar, gnomAD, and VEP results
+dependencies:
+  python: ">=3.11"
+  packages: []
+tags:
+  - vcf
+  - variants
+  - annotation
+  - clinvar
+  - gnomad
+  - vep
+  - genomics
+demo_data:
+  - path: examples/demo_output/report.md
+    description: Pre-generated demo report for 5 clinically relevant variants
+endpoints:
+  cli: python skills/vcf-annotator/vcf_annotator.py --input {input} --output {output_dir}
+metadata:
+  openclaw:
+    requires:
+      always: false
+    homepage: https://github.com/ClawBio/ClawBio
+    os: [darwin, linux]
+    emoji: "🧬"
+    install: []
+    trigger_keywords:
+      - "annotate vcf"
+      - "annotate variants"
+      - "variant annotation"
+      - "clinvar lookup"
+      - "gnomad frequency"
+      - "vep annotation"
+      - "pathogenic variants"
+      - "variant effect"
+      - "annotate my vcf"
+      - "what variants are pathogenic"
 ---
 
 # 🧬 VCF Annotator

@@ -1,6 +1,17 @@
 ---
 name: academic-pipeline
-description: "Orchestrator for the full academic research pipeline: research -] write -] integrity check -] review -] revise -] re-review -] re-revise -] final integrity check -] finalize. Coordinates deep-research, academic-paper, and academic-paper-reviewer into a seamless 10-stage workflow with mandatory integrity verification, two-stage peer review, and reproducible quality gates. Triggers on: academic pipeline, research to paper, full paper workflow, paper pipeline, end-to-end paper, research-to-publication, complete paper workflow."
+description: "Orchestrator for the full academic research pipeline: research -> write -> integrity check -> review -> revise -> re-review -> re-revise -> final integrity check -> finalize. Coordinates deep-research, academic-paper, and academic-paper-reviewer into a seamless 10-stage workflow with mandatory integrity verification, two-stage peer review, and reproducible quality gates. Triggers on: academic pipeline, research to paper, full paper workflow, paper pipeline, end-to-end paper, research-to-publication, complete paper workflow."
+metadata:
+  version: "3.12.1"
+  last_updated: "2026-06-15"
+  depends_on: "deep-research, academic-paper, academic-paper-reviewer"
+  status: active
+  data_access_level: verified_only
+  task_type: open-ended
+  related_skills:
+    - deep-research
+    - academic-paper
+    - academic-paper-reviewer
 ---
 
 # Academic Pipeline v3.12.1 — Full Academic Research Workflow Orchestrator

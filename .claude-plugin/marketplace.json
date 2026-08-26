@@ -5,12 +5,12 @@
   },
   "metadata": {
     "description": "Personal Claude Science skill collection",
-    "version": "1.0.0"
+    "version": "2.0.0"
   },
   "plugins": [
     {
       "name": "claude-science-skills",
-      "description": "196 skills prepared for Claude Science",
+      "description": "214 bundled skills prepared for Claude Science",
       "source": "./",
       "strict": false,
       "skills": [
@@ -151,11 +151,17 @@
         "./skills/clinical-trial-protocol-skill",
         "./skills/de-summary",
         "./skills/deep-research",
+        "./skills/diff-visualizer",
+        "./skills/dispatching-parallel-agents",
         "./skills/docx",
+        "./skills/executing-plans",
         "./skills/experimental-design",
+        "./skills/finishing-a-development-branch",
+        "./skills/frontend-design",
         "./skills/frontend-slides",
         "./skills/generate-image",
         "./skills/gget",
+        "./skills/gitnexus-knowledge-graph",
         "./skills/grant-proposal-assistant",
         "./skills/guizang-ppt-skill",
         "./skills/html-ppt",
@@ -190,11 +196,14 @@
         "./skills/presentation-skill",
         "./skills/pubmed-summariser",
         "./skills/pydeseq2",
+        "./skills/receiving-code-review",
+        "./skills/requesting-code-review",
         "./skills/research-grants",
         "./skills/rnaseq-de",
         "./skills/sample-qc-triage",
         "./skills/scanpy",
         "./skills/scientific-manuscript-review",
+        "./skills/scientific-problem-selection",
         "./skills/scientific-schematics",
         "./skills/scientific-visualization",
         "./skills/scientific-writing",
@@ -202,13 +211,37 @@
         "./skills/scikit-survival",
         "./skills/scrna-orchestrator",
         "./skills/scvelo",
+        "./skills/scvi-tools",
         "./skills/seaborn",
         "./skills/seq-wrangler",
+        "./skills/single-cell-rna-qc",
         "./skills/statistical-analysis",
         "./skills/statsmodels",
+        "./skills/subagent-driven-development",
+        "./skills/systematic-debugging",
+        "./skills/test-driven-development",
+        "./skills/using-git-worktrees",
+        "./skills/using-superpowers",
         "./skills/variant-annotation",
         "./skills/vcf-annotator",
+        "./skills/verification-before-completion",
+        "./skills/writing-plans",
+        "./skills/writing-skills",
         "./skills/xlsx"
+      ]
+    },
+    {
+      "name": "gorden-ppt-skill",
+      "description": "Gorden PPT Skill, fetched from the author repository",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/GordenSun/GordenPPTSkill.git",
+        "ref": "main",
+        "sha": "7d4a61cbd8363b92e4a30784f8ca460a0a2b0a33"
+      },
+      "strict": false,
+      "skills": [
+        "./"
       ]
     }
   ]

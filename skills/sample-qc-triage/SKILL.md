@@ -1,6 +1,52 @@
 ---
 name: sample-qc-triage
-description: "Deterministic multi-sample QC triage for identity, sex, contamination, and batch-shift outliers"
+description: Deterministic multi-sample QC triage for identity, sex, contamination, and batch-shift outliers
+license: MIT
+metadata:
+  version: "0.1.0"
+  author: ClawBio
+  domain: genomics
+  tags:
+    - quality-control
+    - sequencing-qc
+    - triage
+  inputs:
+    - name: input_file
+      type: file
+      format: [csv]
+      description: Sample-level QC metrics table with optional identity checks
+      required: true
+  outputs:
+    - name: report
+      type: file
+      format: [md]
+      description: QC triage report
+    - name: result
+      type: file
+      format: [json]
+      description: Machine-readable sample flags
+  dependencies:
+    python: ">=3.10"
+    packages: []
+  demo_data:
+    - path: demo_qc_metrics.csv
+      description: Synthetic five-sample QC metrics table
+  endpoints:
+    cli: python skills/sample-qc-triage/sample_qc_triage.py --input {input_file} --output {output_dir}
+  openclaw:
+    requires:
+      bins: [python3]
+    always: false
+    emoji: "🔬"
+    homepage: https://github.com/ClawBio/ClawBio
+    os: [darwin, linux]
+    install: []
+    trigger_keywords:
+      - sample QC triage
+      - sequencing QC outliers
+      - sex mismatch
+      - fingerprint concordance
+      - contamination batch shift
 ---
 
 # Sample QC Triage

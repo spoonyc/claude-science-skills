@@ -1,6 +1,68 @@
 ---
 name: variant-annotation
-description: "Annotate VCF variants with Ensembl VEP REST, ClinVar significance, gnomAD/population frequency context, and prioritized variant ranking."
+description: Annotate VCF variants with Ensembl VEP REST, ClinVar significance, gnomAD/population frequency context, and prioritized
+  variant ranking.
+license: MIT
+metadata:
+  version: 0.1.0
+  author: Toby Clark
+  domain: genomics
+  tags:
+  - genomics
+  - vcf
+  - variant-annotation
+  - vep
+  - clinvar
+  - gnomad
+  inputs:
+  - name: input
+    type: file
+    format:
+    - vcf
+    - vcf.gz
+    description: Input VCF containing variant records and optional sample genotype columns
+  outputs:
+  - name: report
+    type: file
+    format: markdown
+    description: Variant annotation summary report with prioritized findings
+  - name: result
+    type: file
+    format: json
+    description: Machine-readable annotation results and summary metrics
+  - name: annotated_variants
+    type: file
+    format: tsv
+    description: Flat per-variant annotation table with consequence, ClinVar, and frequency fields
+  - name: reproducibility
+    type: directory
+    description: Reproduction commands and run metadata for the analysis
+  demo_data:
+  - path: example_data/synthetic_clinvar_panel.vcf
+    description: Bundled synthetic 20-variant VCF used for demo mode
+  openclaw:
+    requires:
+      bins:
+      - python3
+    always: false
+    emoji: 🧬
+    homepage: https://github.com/ClawBio/ClawBio
+    os:
+    - darwin
+    - linux
+    install:
+    - kind: uv
+      package: pysam
+    - kind: uv
+      package: requests
+    trigger_keywords:
+    - vcf
+    - variant annotation
+    - vep
+    - clinvar
+    - gnomad
+    - annotate variants
+    - pathogenic variants
 ---
 
 # 🧬 Variant Annotation

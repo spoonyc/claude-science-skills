@@ -1,6 +1,36 @@
 ---
 name: mem
-description: "Per-project external memory. Splits work notes into topic-based markdown files under the current project's memory/ folder. Saves context window by recalling only the needed chapter. Subcommands: save, recall, update, split, index, catchup, visualize. Separate from Claude Code's built-in /memory (conversation notes) — this is for code/deployment/decision records. 프로젝트별 외장 기억소. 현재 프로젝트의 memory/ 폴더에 주제별 md 파일로 작업 내용을 분할 저장. 컨텍스트 윈도우 절약 + 필요한 챕터만 호출하는 패턴. 서브커맨드: save, recall, update, split, index, catchup, visualize. Claude Code 기본 /memory (대화 메모) 와는 별개 — 이건 코드/배포/결정 기록용. Triggers (Korean): \"메모리에 저장\", \"기억해줘\", \"memory 정리\", \"어디까지 했지\". Triggers (English): \"save to memory\", \"remember this\", \"where were we\", \"memory dump\"."
+version: 1.0.0
+description: |
+  Per-project external memory. Splits work notes into topic-based markdown files under
+  the current project's memory/ folder. Saves context window by recalling only the
+  needed chapter. Subcommands: save, recall, update, split, index, catchup, visualize.
+  Separate from Claude Code's built-in /memory (conversation notes) — this is for
+  code/deployment/decision records.
+
+  프로젝트별 외장 기억소. 현재 프로젝트의 memory/ 폴더에 주제별 md 파일로
+  작업 내용을 분할 저장. 컨텍스트 윈도우 절약 + 필요한 챕터만 호출하는 패턴.
+  서브커맨드: save, recall, update, split, index, catchup, visualize.
+  Claude Code 기본 /memory (대화 메모) 와는 별개 — 이건 코드/배포/결정 기록용.
+
+  Triggers (Korean): "메모리에 저장", "기억해줘", "memory 정리", "어디까지 했지".
+  Triggers (English): "save to memory", "remember this", "where were we", "memory dump".
+triggers:
+  - /mem
+  - 메모리에 저장
+  - memory 정리
+  - 기억해줘
+  - 어디까지 했지
+  - save to memory
+  - remember this
+  - where were we
+allowed-tools:
+  - Bash
+  - Read
+  - Write
+  - Edit
+  - Glob
+  - Grep
 ---
 
 # mem — Per-project External Memory / 프로젝트별 외장 기억소

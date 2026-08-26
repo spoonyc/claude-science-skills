@@ -1,6 +1,24 @@
 ---
 name: academic-research-suite
-description: "Codex-native Academic Research Skills suite for deep research, academic paper writing, manuscript review, full research-to-paper pipelines, and experiment planning or validation. Use when the user asks for deep research, literature review, systematic review, meta-analysis, research question refinement, academic paper drafting, paper revision, citation or integrity checks, reviewer simulation, peer review, editorial decision letters, research-to-paper workflows, experiment execution planning, statistical interpretation, or human study protocol support. Also use for Claude-style ARS command aliases such as /ars-plan, ars-plan, /ars-outline, /ars-abstract, /ars-lit-review, /ars-citation-check, /ars-disclosure, /ars-format-convert, /ars-revision-coach, /ars-revision, /ars-reviewer, /ars-mark-read, /ars-unmark-read, /ars-cache-invalidate, and /ars-full. This skill vendors ARS role prompts, references, templates, and shared handoff schemas under ars/."
+description: >
+  Codex-native Academic Research Skills suite for deep research, academic paper
+  writing, manuscript review, full research-to-paper pipelines, and experiment
+  planning or validation. Use when the user asks for deep research, literature
+  review, systematic review, meta-analysis, research question refinement,
+  academic paper drafting, paper revision, citation or integrity checks,
+  reviewer simulation, peer review, editorial decision letters, research-to-paper
+  workflows, experiment execution planning, statistical interpretation, or human
+  study protocol support. Also use for Claude-style ARS command aliases such as
+  /ars-plan, ars-plan, /ars-outline, /ars-abstract, /ars-lit-review,
+  /ars-citation-check, /ars-disclosure, /ars-format-convert,
+  /ars-revision-coach, /ars-revision, /ars-reviewer, /ars-mark-read,
+  /ars-unmark-read, /ars-cache-invalidate, and /ars-full. This skill vendors ARS role prompts,
+  references, templates, and shared handoff schemas under ars/.
+metadata:
+  version: "0.1.12"
+  upstream_suite: "academic-research-skills"
+  codex_adapter: true
+allowed-tools: Read, Glob, Grep, WebSearch, Bash(uv *), Bash(python *), Bash(python3 *)
 ---
 
 # Academic Research Suite for Codex

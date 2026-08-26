@@ -1,6 +1,6 @@
 ---
 name: medical-opening-defense-ppt-style
-description: "Create, revise, or restyle medical graduate opening-defense PowerPoint decks in the learned Chinese hospital/medical-school style from a reference deck. Use when the user asks to make or polish an 开题答辩, 专硕/学硕开题, 医学答辩, hospital research proposal PPT, or to imitate the style of “12号-专硕-果彤-开题答辩.pptx”."
+description: Create, revise, or restyle medical graduate opening-defense PowerPoint decks in the learned Chinese hospital/medical-school style from a reference deck. Use when the user asks to make or polish an 开题答辩, 专硕/学硕开题, 医学答辩, hospital research proposal PPT, or to imitate the style of “12号-专硕-果彤-开题答辩.pptx”.
 ---
 
 # Medical Opening Defense PPT Style
